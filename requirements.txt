@@ -1,0 +1,36 @@
+# 小八翻唱视频生成器 - 环境依赖
+# 安装方式: conda create -n xiaoba python=3.10 && conda activate xiaoba && pip install -r requirements.txt
+
+# ============ 核心依赖 ============
+numpy>=2.0,<3.0
+moviepy>=2.1.0
+Pillow>=11.0
+soundfile>=0.12
+librosa>=0.10
+demucs>=4.0
+
+# ============ PyTorch (CUDA 11.8) ============
+# 请根据显卡CUDA版本选择对应安装命令，不要直接 pip install torch
+# CUDA 11.8:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# CUDA 12.8:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+# CPU only:
+#   pip install torch torchvision torchaudio
+torch>=2.0
+torchaudio>=2.0
+
+# ============ 语音转换 ============
+# RVC推理包（二选一：pip安装 或 本地RVC仓库）
+# 如果本地已有RVC项目，可在代码中通过路径调用，无需安装此包
+rvc-python>=0.1
+
+# ============ 歌词检测 ============
+faster-whisper>=1.0
+# openai-whisper 作为 faster-whisper 的备用方案，按需安装
+# openai-whisper>=20230314
+
+# ============ 辅助依赖 ============
+scipy>=1.10
+imageio-ffmpeg>=0.4
+proglog>=0.1

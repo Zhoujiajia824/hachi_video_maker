@@ -1,0 +1,29 @@
+{
+  "song": "./input/qilixiang.wav",
+  "start_time": "1:20",
+  "duration": 5,
+  "bg": "./input/bg.jpg",
+  "character": "./input/hachi.png",
+  "character_config": {
+    "height": 0.15,
+    "pos_x": 0.55,
+    "pos_y": 0.8
+  },
+  "lyrics": [
+    {"text": "窗外的麻雀", "start": 0.0, "end": 1.25},
+    {"text": "在电线杆上多嘴", "start": 1.25, "end": 2.5},
+    {"text": "你说这一句", "start": 2.5, "end": 3.75},
+    {"text": "很有夏天的感觉", "start": 3.75, "end": 5.0}
+  ],
+  "mode": "sing",
+  "model_dir": "./models/hachiware/",
+  "pitch_change": 5,
+  "index_rate": 0.5,
+  "tag_config": {
+    "text": "#小八翻唱 \n #《七里香》",
+    "font_size": 36,
+    "color": "#FFD700",
+    "position": ["center", 120]
+  },
+  "output": "./output/七里香_小八版.mp4"
+}

@@ -1,0 +1,89 @@
+{
+  "canvas": "1:1",
+  "song": "./input/ruguodeshi.wav",
+  "start_time": "1:15.00",
+  "duration": 45.00,
+  "bg": "./input/bg2.jpg",
+  "character": "./input/hachi.png",
+  "character_config": {
+    "height": 0.4,
+    "pos_x": 0.6,
+    "pos_y": 0.7,
+    "frame_dur": 0.2
+  },
+  "character_frames": [
+    "./input/hachi_1.png",
+    "./input/hachi_2.png",
+    "./input/hachi_3.png",
+    "./input/hachi_4.png",
+    "./input/hachi_5.png",
+    "./input/hachi_6.png",
+    "./input/hachi_7.png",
+    "./input/hachi_8.png"
+  ],
+  "lyrics": [
+    {
+    "text": "如果你已经不能控制 每天想我一次",
+    "start": 0.02,
+    "end": 4.52
+  },
+  {
+    "text": "如果你因为我而诚实",
+    "start": 4.52,
+    "end": 7.52
+  },
+  {
+    "text": "如果你看我的电影 听我爱的CD",
+    "start": 7.52,
+    "end": 11.52
+  },
+  {
+    "text": "如果你能带我一起旅行",
+    "start": 11.52,
+    "end": 14.52
+  },
+  {
+    "text": "如果你决定跟随感觉 为爱勇敢一次",
+    "start": 14.52,
+    "end": 19.02
+  },
+  {
+    "text": "如果你说我们有彼此",
+    "start": 19.02,
+    "end": 22.52
+  },
+  {
+    "text": "如果你会开始相信 这般恋爱心情",
+    "start": 22.52,
+    "end": 26.52
+  },
+  {
+    "text": "如果你能给我如果的事",
+    "start": 26.52,
+    "end": 30.02
+  }
+  ],
+  "mode": "play",
+  "model_dir": "./models/hachiware2/",
+  "pitch_change": 0,
+  "index_rate": 0.3,
+  "protect": 0.5,
+  "filter_radius": 4,
+  "acappella": false,
+  "subtitle_config": {
+    "base_y": 800,
+    "line_gap": 60,
+    "font_size": 68,
+    "show_preview": false
+  },
+  "tag_config": {
+    "lines": [
+      {"text": "《如果的事》", "font_size": 60},
+      {"text": "演唱:小八", "font_size": 36}
+    ],
+    "color": "#FFFFFF",
+    "position": ["center", 180],
+    "line_gap": 30
+  },
+  "output": "./output/如果的事_小八.mp4"
+}

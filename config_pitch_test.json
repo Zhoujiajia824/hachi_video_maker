@@ -1,0 +1,26 @@
+{
+  "song": "./input/qilixiang.wav",
+  "highlight": "auto",
+  "bg": "./input/bg.jpg",
+  "character": "./input/hachi.png",
+  "lyrics": [
+    {"text": "窗外的麻雀 在电线杆上多嘴", "start": 0.0, "end": 4.5},
+    {"text": "你说这一句 很有夏天的感觉", "start": 4.5, "end": 9.0},
+    {"text": "手中的铅笔 在纸上来来回回", "start": 9.0, "end": 13.5},
+    {"text": "我用几行字形容你是我的谁", "start": 13.5, "end": 18.0},
+    {"text": "秋刀鱼的滋味 猫跟你都想了解", "start": 18.0, "end": 22.5},
+    {"text": "初恋的香味就这样被我们寻回", "start": 22.5, "end": 27.0},
+    {"text": "那温暖的阳光 像刚摘的鲜艳草莓", "start": 27.0, "end": 31.5},
+    {"text": "你说你舍不得吃掉这一种感觉", "start": 31.5, "end": 36.0}
+  ],
+  "mode": "sing",
+  "model_dir": "./models/hachiware/",
+  "pitch_change": 5,
+  "tag_config": {
+    "text": "#小八翻唱 #chiikawa #周杰伦 #AI翻唱",
+    "font_size": 36,
+    "color": "#FFD700",
+    "position": ["center", 120]
+  },
+  "output": "./output/七里香_小八版_p5.mp4"
+}
